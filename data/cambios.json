@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-09T09:24:45.246Z",
+ "revisado": "2026-12-09T14:58:15.021Z",
  "tipoHoy": {
   "fecha": "2026-12-09",
   "tipo": "habiles",
@@ -8,6 +8,7 @@
    "6": "habiles",
    "12": "habiles",
    "15": "habiles",
+   "20": "habiles",
    "22": "habiles",
    "24": "habiles",
    "17-AM": "habiles",
@@ -27,9 +28,7 @@
    "S": "habiles"
   }
  },
- "errores": [
-  "horarios-linea-20: No se pudo bajar https://www.paranaonline.com.ar/horarios-linea-20/: fetch failed"
- ],
+ "errores": [],
  "historial": [
   {
    "fecha": "2026-12-09",
