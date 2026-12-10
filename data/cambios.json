@@ -1,7 +1,7 @@
 {
- "revisado": "2026-12-10T02:05:15.294Z",
+ "revisado": "2026-12-10T07:32:59.449Z",
  "tipoHoy": {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "tipo": "habiles",
   "porLinea": {
    "4": "habiles",
@@ -30,6 +30,27 @@
  },
  "errores": [],
  "historial": [
+  {
+   "fecha": "2026-12-10",
+   "linea": "S",
+   "detalle": [
+    "34: pasó de 17 a 16 paradas"
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "linea": "P",
+   "detalle": [
+    "39: pasó de 13 a 12 paradas"
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "linea": "B",
+   "detalle": [
+    "3: pasó de 21 a 18 paradas"
+   ]
+  },
   {
    "fecha": "2026-12-09",
    "linea": "S",
@@ -305,32 +326,6 @@
    "linea": "F",
    "detalle": [
     "Sentido 33: nuevo"
-   ]
-  },
-  {
-   "fecha": "2026-11-16",
-   "linea": "C",
-   "detalle": [
-    "5: pasó de 3 a 5 paradas",
-    "5: 2 parada(s) nuevas o corridas de lugar",
-    "Sentido 7: nuevo",
-    "Sentido 8: nuevo",
-    "Sentido 40: nuevo"
-   ]
-  },
-  {
-   "fecha": "2026-11-16",
-   "linea": "B",
-   "detalle": [
-    "3: pasó de 18 a 21 paradas",
-    "3: 3 parada(s) nuevas o corridas de lugar"
-   ]
-  },
-  {
-   "fecha": "2026-11-15",
-   "linea": "L",
-   "detalle": [
-    "Línea nueva en los datos"
    ]
   }
  ]
