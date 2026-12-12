@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-12T07:33:30.520Z",
+ "revisado": "2026-12-12T09:37:14.037Z",
  "tipoHoy": {
   "fecha": "2026-12-12",
   "tipo": "sabado",
@@ -30,6 +30,13 @@
  },
  "errores": [],
  "historial": [
+  {
+   "fecha": "2026-12-12",
+   "linea": "P",
+   "detalle": [
+    "39: pasó de 13 a 12 paradas"
+   ]
+  },
   {
    "fecha": "2026-12-12",
    "linea": "P",
@@ -317,14 +324,6 @@
    "linea": "B",
    "detalle": [
     "3: pasó de 21 a 18 paradas"
-   ]
-  },
-  {
-   "fecha": "2026-11-16",
-   "linea": "S",
-   "detalle": [
-    "34: pasó de 16 a 17 paradas",
-    "34: 1 parada(s) nuevas o corridas de lugar"
    ]
   }
  ]
